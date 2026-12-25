@@ -16,7 +16,16 @@ Les sessions ci-dessous sont des pistes repérées lors de la veille initiale et
 | PARIS21 | Forums et événements statistiques | À confirmer | Selon événement | Veille à effectuer |
 | CEA / CESAP | CART – recherche appliquée sur l'état civil et les statistiques vitales, Cohort 2 | 3 fév. 2025 – mars 2026 ; ateliers Nairobi (25–29 août 2025) et Thaïlande (27–29 mars 2026) | Appel historique clôturé | Terminé ; surveiller un prochain appel |
 
+
+| Migration Policy Centre / EUI | Migration Winter Academy, Florence | 1–5 fév. 2027 | 7 janv. 2027 (candidatures payantes) | Annoncée ; frais 1 500 € ; échéance bourse passée |
+| Migration Policy Centre / EUI | East Africa Migration Academy, Nairobi | 19–23 avr. 2027 | 7 janv. (tarif préférentiel) ; 13 janv. 2027 (générale) | Annoncée ; 1 250 € tarif préférentiel / 1 500 € normal ; aides conditionnelles |
+| Migration Policy Centre / EUI | Migration Summer School, Florence | Édition 2027 non publiée | Non publiée | Édition 2026 terminée ; surveiller l'annonce 2027 |
+
 ## Liens directs
+
+- EUI – Migration Winter Academy : https://exed.eui.eu/open-courses/migration-winter-academy
+- EUI – East Africa Migration Academy : https://exed.eui.eu/open-courses/east-africa-migration-academy
+- EUI – Migration Summer School : https://exed.eui.eu/open-courses/migration-summer-school
 - STATAFRIC : https://statafric.au.int/en/documents/2026-12-21/programme-de-formation-aux-programmes-statistiques-internationaux
 - IDEP : https://www.uneca.org/online-course-integrated-development-planning
 - FMI/CEF : https://www.cef.imf.org/content/cef-imf/en1/Training/course-descriptions-2027.html
