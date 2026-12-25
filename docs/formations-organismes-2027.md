@@ -6,6 +6,23 @@ Les dates ci-dessous sont des pistes repérées lors de la veille initiale et do
 Programme de formation aux programmes statistiques internationaux : systèmes statistiques, GSBPM, qualité/DQAF, SDMX, statistiques économiques et sociales, formation de formateurs, genre, handicap, climat, environnement et géospatial. Format hybride, français/anglais. Sélection institutionnelle de 2 à 3 praticiens par INS participant. Programme publié ; échéance non publiée.
 https://statafric.au.int/en/documents/2026-12-21/programme-de-formation-aux-programmes-statistiques-internationaux
 
+## CEA / CESAP – CART : état civil et statistiques de l'état civil
+Le programme CRVS Applied Research and Training (CART) accompagne les professionnels de l'état civil, des instituts nationaux de statistique et des administrations concernées dans la conduite d'une recherche appliquée sur les systèmes d'enregistrement des faits d'état civil et l'utilisation des statistiques vitales.
+
+**Deuxième cohorte :** lancée le 3 février 2025 avec 63 participants (22 de pays de la CEA et 41 de pays de la CESAP). Le parcours combinait apprentissage en ligne, mentorat personnalisé et ateliers présentiels. Les ateliers ont eu lieu à Nairobi du 25 au 29 août 2025, puis à Samut Prakan (Thaïlande) du 27 au 29 mars 2026. Cette cohorte est terminée.
+
+Les thèmes abordés comprenaient l'amélioration des systèmes, l'équité d'accès aux services d'enregistrement, la qualité des données et de la certification des causes de décès, et l'évaluation des activités CRVS.
+
+Les critères historiques de sélection associés à l'appel 2024 mentionnaient une activité professionnelle liée au système CRVS, un diplôme universitaire, la maîtrise de l'anglais pour suivre les modules (rapport de recherche possible en français), l'accès à Internet et une proposition de recherche. Djibouti figure dans la liste des États membres de la CEA admissibles de ce document historique. Ces éléments ne préjugent pas des critères d'un prochain appel.
+
+**Prochaine cohorte :** aucune nouvelle date de candidature confirmée au 26 décembre 2026. La Cohort 3 a été lancée en janvier 2026 et son appel est indiqué comme clôturé.
+Fiche détaillée : [CART – état civil et statistiques de l'état civil, deuxième cohorte](cart-etat-civil-statistiques-cohorte-2.md).
+Ressources officielles :
+- Initiative CART : https://getinthepicture.org/research/crvs-applied-research-training-initiative
+- Cohort 2 : https://crvs.unescap.org/news/cart-cohort-2-launched
+- Critères de sélection historiques : https://crvs.unescap.org/system/files/sites/default/files/criteria_for_selection_2024CART.pdf
+- Ressources APAI-CRVS : https://apai-crvs.uneca.org/index.php/research
+
 ## IDEP / CEA
 Domaines : planification du développement, gouvernance des données, transformation numérique, suivi-évaluation et statistiques.
 Catalogue : https://knowledge.uneca.org/idep/online-programme
