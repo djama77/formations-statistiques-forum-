@@ -1,0 +1,39 @@
+name: Importer le PDF officiel STATAFRIC
+
+on:
+  push:
+    paths:
+      - ".github/workflows/import-statafric-pdf.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  import-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Télécharger et vérifier le PDF officiel
+        run: |
+          mkdir -p docs
+          curl --fail --location --retry 3 \
+            "https://statafric.au.int/sites/default/files/2026-12/programme_de_formation_aux_programmes_statistiques_internationaux_fr_0.pdf" \
+            --output "docs/programme-statafric-complet-fr.pdf"
+          file "docs/programme-statafric-complet-fr.pdf"
+          test "$(head -c 4 docs/programme-statafric-complet-fr.pdf)" = "%PDF"
+          test "$(stat -c%s docs/programme-statafric-complet-fr.pdf)" -gt 100000
+
+      - name: Ajouter le document intégral au dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/programme-statafric-complet-fr.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Add complete official STATAFRIC training programme PDF"
+            git push origin HEAD:main
+          fi
