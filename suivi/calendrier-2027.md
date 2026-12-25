@@ -1,6 +1,6 @@
 # Calendrier de veille – formations et forums 2027
 
-Les sessions ci-dessous sont des pistes repérées lors de la veille initiale. Vérifier les dates, échéances et critères auprès de l'organisateur avant toute candidature.
+Les sessions ci-dessous sont des pistes repérées lors de la veille initiale et doivent être revérifiées auprès des organisateurs. Les activités achevées sont conservées comme références documentaires et ne sont pas des candidatures ouvertes.
 
 | Organisme | Opportunité | Dates repérées | Échéance repérée | Statut initial |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Les sessions ci-dessous sont des pistes repérées lors de la veille initiale. V
 | UNSD / ONU | Commission statistique et événements | À publier | Selon événement | Veille à effectuer |
 | ISI | Congrès et événements statistiques | À confirmer | Selon événement | Veille à effectuer |
 | PARIS21 | Forums et événements statistiques | À confirmer | Selon événement | Veille à effectuer |
+| CEA / CESAP | CART – recherche appliquée sur l'état civil et les statistiques vitales, Cohort 2 | 3 fév. 2025 – mars 2026 ; ateliers Nairobi (25–29 août 2025) et Thaïlande (27–29 mars 2026) | Appel historique clôturé | Terminé ; surveiller un prochain appel |
 
 ## Liens directs
 - STATAFRIC : https://statafric.au.int/en/documents/2026-12-21/programme-de-formation-aux-programmes-statistiques-internationaux
@@ -22,6 +23,9 @@ Les sessions ci-dessous sont des pistes repérées lors de la veille initiale. V
 - FMI GFS : https://www.imf.org/en/capacity-development/training/icdtc/schedule/ol/2026/gfsxol26-159
 - CEA leadership : https://www.uneca.org/data-and-statistics/statistical-leadership-programme
 - EAC : https://eac.opendataforafrica.org/mcpcoed/eac-statistics-e-learning-resources
+- CART – initiative : https://getinthepicture.org/research/crvs-applied-research-training-initiative
+- CART – Cohort 2 : https://crvs.unescap.org/news/cart-cohort-2-launched
+- APAI-CRVS – ressources techniques : https://apai-crvs.uneca.org/index.php/research
 - UNSD : https://unstats.un.org/
 - ISI : https://isi-web.org/
 - PARIS21 : https://www.paris21.org/
@@ -46,7 +50,6 @@ Les sessions ci-dessous sont des pistes repérées lors de la veille initiale. V
 
 Dossier et liens de candidature : [Formations statistiques en français](../docs/formations-statistiques-francais-2027.md). Les échéances ne doivent pas être considérées comme confirmées avant vérification sur la page officielle.
 
-
 ## Sélection : formations gratuites, certifiantes ou financées
 
 | Organisme | Formation | Coût / financement | Certificat | Langue / admissibilité |
@@ -58,3 +61,11 @@ Dossier et liens de candidature : [Formations statistiques en français](../docs
 | FMI | EDSx – dette extérieure | Gratuit selon programme externe FMI 2027 | À vérifier | Session française à confirmer ; critères pays membre et institution |
 
 Guide détaillé : [Formations gratuites, certifiantes ou financées – sélection 2027](../guides/formations-gratuites-certifiantes-financees-2027.md). Les frais de voyage, l'hébergement et les indemnités ne sont jamais considérés comme couverts sans confirmation explicite.
+
+## Dossier spécialisé : état civil et statistiques vitales
+
+La deuxième cohorte du programme CART (CRVS Applied Research and Training), conjointement organisée par la CEA et la CESAP, s'est déroulée de février 2025 à mars 2026. Elle est terminée. Les critères historiques de sélection incluaient une activité professionnelle liée au système CRVS, un diplôme universitaire, une capacité à suivre les modules en anglais (avec possibilité de rédiger le rapport en français) et une proposition de recherche appliquée. Djibouti figurait dans la liste des pays CEA admissibles dans le document de critères de l'appel historique.
+
+**Prochaine cohorte :** aucune date d'ouverture d'un nouvel appel n'est confirmée dans cette veille. La Cohort 3 a été lancée en janvier 2026 et son appel est indiqué comme clôturé. Surveiller les annonces officielles de la CEA et de la CESAP.
+
+Fiche détaillée : [CART – état civil et statistiques de l'état civil, deuxième cohorte](../docs/cart-etat-civil-statistiques-cohorte-2.md).
