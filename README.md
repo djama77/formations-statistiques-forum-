@@ -46,6 +46,7 @@ Ce dépôt centralise les possibilités de renforcement des capacités pour les 
 - [Programme STATAFRIC – description, critères et candidature](docs/statafric-programme-2027.md)
 - [PDF officiel STATAFRIC – document intégral en français (66 pages)](docs/programme-statafric-complet-fr.pdf)
 - [Panorama des formations et plateformes](docs/formations-organismes-2027.md)
+- [Formations statistiques dispensées en français – 2027](docs/formations-statistiques-francais-2027.md)
 - [Forums et événements internationaux](docs/forums-internationaux-2027.md)
 - [Guide de candidature pour les agents des INS](guides/guide-candidature-ins.md)
 - [Modèle de demande de désignation à la DAF – STATAFRIC](docs/demande-designation-statafric.md)
