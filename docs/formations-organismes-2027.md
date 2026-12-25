@@ -51,6 +51,24 @@ Contact indiqué : IDT.Training@ons.gov.uk
 Ressources sur les statistiques du secteur extérieur/BPM7, pauvreté, statistiques monétaires et financières, solidité financière, finances publiques et dette publique. Vérifier les conditions d'accès et de certification de chaque module.
 https://eac.opendataforafrica.org/mcpcoed/eac-statistics-e-learning-resources
 
+
+## Migration Policy Centre – European University Institute (EUI)
+
+Le Migration Policy Centre de l'EUI propose des formations intensives sur les migrations internationales et la mobilité humaine. Un dossier séparé suit les éditions 2027, leurs conditions et leurs échéances.
+
+- **Migration Winter Academy**, Florence, 1–5 février 2027 : thème « Attitudes, Media, and Public Debates » ; frais affichés 1 500 € ; date limite des candidatures payantes 7 janvier 2027. La période de demande de bourse (jusqu'au 15 novembre 2026) est passée.
+- **East Africa Migration Academy**, Nairobi, 19–23 avril 2027 : changement climatique, mobilité humaine et développement ; tarif préférentiel 1 250 € jusqu'au 7 janvier 2027, tarif normal 1 500 € jusqu'au 13 janvier 2027 ; jusqu'à cinq aides partielles/complètes selon les critères publiés.
+- **Migration Summer School**, Florence : édition 2026 terminée ; dates et appel 2027 non publiés à la date de vérification.
+
+Les deux académies 2027 exigent notamment un master pertinent ou une expérience équivalente, une expérience dans le domaine migratoire et une excellente maîtrise de l'anglais. Les frais de voyage et d'hébergement sont à examiner séparément des frais pédagogiques.
+
+Dossier détaillé : [Formations intensives sur les migrations – 2027](formations-migration-2027.md).
+
+Sources officielles :
+- https://exed.eui.eu/open-courses/migration-winter-academy
+- https://exed.eui.eu/open-courses/east-africa-migration-academy
+- https://exed.eui.eu/open-courses/migration-summer-school
+
 ## Autres plateformes
 - STATAFRIC / Union africaine : https://learn.au.int/fr/node/592
 - CEA Regional Hub : https://ecastats.uneca.org/regionalhub/en-us/Training
