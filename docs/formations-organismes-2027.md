@@ -43,3 +43,7 @@ https://eac.opendataforafrica.org/mcpcoed/eac-statistics-e-learning-resources
 Suivre les annonces de renforcement des capacités en intelligence artificielle et science des données. Ne considérer aucune session 2027 comme ouverte sans appel officiel, calendrier et procédure de candidature publiés.
 
 Pour chaque offre, enregistrer l'organisme, le titre, le domaine, le lieu, les dates, l'échéance, le format, la langue, les critères, les frais, le financement, la procédure, le lien officiel, la date de vérification et le statut.
+
+## Formations statistiques en français – veille dédiée
+Un dossier séparé recense les cours dont la langue française est annoncée : FMI (GFSx, EDSx), ONU/CNUCED/OMC (statistiques du commerce international des services), UNITAR (indicateurs environnementaux des ODD) et IDEP (mesure des flux financiers illicites). Il distingue les cours francophones confirmés des simples interfaces françaises et signale les dates ou appels à revérifier.
+Dossier détaillé : [Formations statistiques dispensées en français – 2027](formations-statistiques-francais-2027.md).
