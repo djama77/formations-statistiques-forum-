@@ -45,3 +45,16 @@ Les sessions ci-dessous sont des pistes repérées lors de la veille initiale. V
 | IDEP / CEA | Mesure des flux financiers illicites | Session repérée depuis nov. 2026 | Français / anglais | Nouvelle session à confirmer |
 
 Dossier et liens de candidature : [Formations statistiques en français](../docs/formations-statistiques-francais-2027.md). Les échéances ne doivent pas être considérées comme confirmées avant vérification sur la page officielle.
+
+
+## Sélection : formations gratuites, certifiantes ou financées
+
+| Organisme | Formation | Coût / financement | Certificat | Langue / admissibilité |
+|---|---|---|---|---|
+| FMI | GFSx – finances publiques | Gratuit selon programme externe FMI 2027 | À vérifier | Session française à confirmer ; critères pays membre et institution |
+| ONU / UNSD | Assurance qualité statistique (UN NQAF) | Frais à vérifier | Oui, après réussite | Langue à confirmer sur la plateforme ; cours annoncé ouvert à tous |
+| IDEP / CEA | Integrated Development Planning | Financé par BADEA | À confirmer | Français/anglais annoncés ; admissibilité Djibouti à confirmer |
+| IDEP / CEA | Mesure des flux financiers illicites | Financement à confirmer | À confirmer | Français/anglais ; nouvelle session à confirmer |
+| FMI | EDSx – dette extérieure | Gratuit selon programme externe FMI 2027 | À vérifier | Session française à confirmer ; critères pays membre et institution |
+
+Guide détaillé : [Formations gratuites, certifiantes ou financées – sélection 2027](../guides/formations-gratuites-certifiantes-financees-2027.md). Les frais de voyage, l'hébergement et les indemnités ne sont jamais considérés comme couverts sans confirmation explicite.
