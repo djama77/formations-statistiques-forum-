@@ -33,3 +33,15 @@ Les sessions ci-dessous sont des pistes repérées lors de la veille initiale. V
 - Marquer clôturé après la date limite confirmée.
 - Ne pas présenter une plateforme permanente comme un appel 2027 ouvert.
 - Suivre séparément les forums et les formations.
+
+## Formations en français – suivi complémentaire
+
+| Organisme | Formation | Dates / échéance repérées | Langue | Statut |
+|---|---|---|---|---|
+| FMI | GFSx – statistiques de finances publiques | Parcours jusqu'au 15 avr. 2027 ; échéance annoncée 1 avr. 2027 | Français | À revérifier |
+| FMI | EDSx – statistiques de la dette extérieure | Fin annoncée 15 avr. 2027 ; échéance annoncée 1 avr. 2027 | Français | À revérifier |
+| ONU / CNUCED / OMC | Statistiques du commerce international des services | Édition 2027 annoncée ; dates non publiées | Français / anglais | Dates à confirmer |
+| UNITAR et partenaires ONU | Indicateurs environnementaux des ODD | Échéance affichée 31 déc. 2026 | Français | Vérifier nouvelle session |
+| IDEP / CEA | Mesure des flux financiers illicites | Session repérée depuis nov. 2026 | Français / anglais | Nouvelle session à confirmer |
+
+Dossier et liens de candidature : [Formations statistiques en français](../docs/formations-statistiques-francais-2027.md). Les échéances ne doivent pas être considérées comme confirmées avant vérification sur la page officielle.
