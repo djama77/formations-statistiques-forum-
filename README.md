@@ -49,6 +49,7 @@ Ce dépôt centralise les possibilités de renforcement des capacités pour les 
 - [PDF officiel STATAFRIC – document intégral en français (66 pages)](docs/programme-statafric-complet-fr.pdf)
 - [Panorama des formations et plateformes](docs/formations-organismes-2027.md)
 - [Formations statistiques dispensées en français – 2027](docs/formations-statistiques-francais-2027.md)
+- [Formations intensives sur les migrations – 2027 (EUI, Florence et Nairobi)](docs/formations-migration-2027.md)
 - [CART – état civil et statistiques de l'état civil, deuxième cohorte](docs/cart-etat-civil-statistiques-cohorte-2.md)
 - [Forums et événements internationaux](docs/forums-internationaux-2027.md)
 - [Guide de candidature pour les agents des INS](guides/guide-candidature-ins.md)
