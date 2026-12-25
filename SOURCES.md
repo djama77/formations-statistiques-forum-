@@ -27,3 +27,11 @@ Pour chaque offre, vérifier l'annonce officielle, sa date de publication, la da
 Ce dépôt est une veille documentaire, pas une garantie d'admission ou de financement. Certaines dates de formation sont issues d'une veille initiale et restent marquées « à revérifier ». Une plateforme permanente ne prouve pas qu'une session 2027 est ouverte. Les forums sans calendrier publié restent « à confirmer ».
 
 Mise à jour initiale : 26 décembre 2026.
+- FMI – GFSx en français : https://www.imf.org/fr/capacity-development/training/icdtc/courses/gfsx
+- FMI – EDSx en français : https://www.imf.org/fr/Capacity-Development/Training/ICDTC/Courses/EDSX
+- ONU / CNUCED / OMC – statistiques du commerce des services : https://unstats.un.org/unsd/trade/events/2026/SITS2026/default.asp
+- UNITAR – indicateurs environnementaux des ODD : https://event.unitar.org/fr/product/15043
+- IDEP – flux financiers illicites : https://knowledge.uneca.org/IDEP/fr/product/21
+- IDEP – catalogue français : https://knowledge.uneca.org/IDEP/fr
+- UN Global Platform – Official Statistics (interface française) : https://learning.officialstatistics.org/?lang=fr
+- UNSD – e-learning : https://unstats.un.org/capacity-development/e-learning
