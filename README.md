@@ -47,6 +47,7 @@ Ce dépôt centralise les possibilités de renforcement des capacités pour les 
 - [Panorama des formations et plateformes](docs/formations-organismes-2027.md)
 - [Forums et événements internationaux](docs/forums-internationaux-2027.md)
 - [Guide de candidature pour les agents des INS](guides/guide-candidature-ins.md)
+- [Modèle de demande de désignation à la DAF – STATAFRIC](docs/demande-designation-statafric.md)
 - [Calendrier et suivi des opportunités](suivi/calendrier-2027.md)
 - [Sources officielles et règles de vérification](SOURCES.md)
 
@@ -64,4 +65,4 @@ Chaque opportunité doit être classée dans l'une des catégories suivantes :
 
 Pour chaque nouvelle opportunité, ajouter : organisme, titre, domaine, pays/lieu, format, langue, public cible, critères, dates, date limite, frais/financement, procédure, lien officiel, date de vérification et statut.
 
-**Dernière initialisation : 26 décembre 2026.** Les calendriers et conditions doivent être revérifiés auprès des organisateurs avant toute candidature.
+**Dernière mise à jour : 26 décembre 2026.** Les calendriers et conditions doivent être revérifiés auprès des organisateurs avant toute candidature.
