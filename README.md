@@ -27,6 +27,7 @@ Ce dépôt centralise les possibilités de renforcement des capacités pour les 
 - Géomatique, données géospatiales et cartographie.
 - Suivi-évaluation, planification et leadership statistique.
 - Formation de formateurs et harmonisation statistique africaine.
+- **État civil et statistiques de l'état civil (CRVS)** : enregistrement des naissances et décès, causes de décès, qualité des données vitales, recherche appliquée et production de rapports.
 - Forums internationaux, conférences et événements professionnels.
 
 ## Organismes et plateformes suivis
@@ -38,6 +39,7 @@ Ce dépôt centralise les possibilités de renforcement des capacités pour les 
 | IDEP / CEA | Planification, gouvernance des données, statistiques et développement | https://www.uneca.org/idep |
 | FMI | Comptes nationaux, finances publiques, dette, statistiques monétaires | https://www.imf.org/en/Capacity-Development/Training |
 | CEA / UNECA | Leadership statistique, données et renforcement des capacités | https://www.uneca.org/data-and-statistics |
+| CEA / CESAP – CART | Recherche appliquée et formation sur l'état civil et les statistiques vitales | https://getinthepicture.org/research/crvs-applied-research-training-initiative |
 | EAC | Ressources d'apprentissage statistique en ligne | https://eac.opendataforafrica.org/mcpcoed/eac-statistics-e-learning-resources |
 | UN Global Platform / Official Statistics | Formation et apprentissage pour les statistiques officielles | https://learning.officialstatistics.org/ |
 
@@ -47,6 +49,7 @@ Ce dépôt centralise les possibilités de renforcement des capacités pour les 
 - [PDF officiel STATAFRIC – document intégral en français (66 pages)](docs/programme-statafric-complet-fr.pdf)
 - [Panorama des formations et plateformes](docs/formations-organismes-2027.md)
 - [Formations statistiques dispensées en français – 2027](docs/formations-statistiques-francais-2027.md)
+- [CART – état civil et statistiques de l'état civil, deuxième cohorte](docs/cart-etat-civil-statistiques-cohorte-2.md)
 - [Forums et événements internationaux](docs/forums-internationaux-2027.md)
 - [Guide de candidature pour les agents des INS](guides/guide-candidature-ins.md)
 - [Formations gratuites, certifiantes ou financées – sélection 2027](guides/formations-gratuites-certifiantes-financees-2027.md)
