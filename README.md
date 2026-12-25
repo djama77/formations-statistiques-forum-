@@ -49,6 +49,7 @@ Ce dépôt centralise les possibilités de renforcement des capacités pour les 
 - [Formations statistiques dispensées en français – 2027](docs/formations-statistiques-francais-2027.md)
 - [Forums et événements internationaux](docs/forums-internationaux-2027.md)
 - [Guide de candidature pour les agents des INS](guides/guide-candidature-ins.md)
+- [Formations gratuites, certifiantes ou financées – sélection 2027](guides/formations-gratuites-certifiantes-financees-2027.md)
 - [Modèle de demande de désignation à la DAF – STATAFRIC](docs/demande-designation-statafric.md)
 - [Calendrier et suivi des opportunités](suivi/calendrier-2027.md)
 - [Sources officielles et règles de vérification](SOURCES.md)
